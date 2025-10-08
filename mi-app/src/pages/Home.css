@@ -1,0 +1,19 @@
+.grid-container{
+    display: grid;
+    grid-template-areas:
+    "cabecera cabecera"
+    "main main"
+    "footer footer";
+    
+}
+.cabecera{
+    grid-area: cabecera;
+}
+main{
+    grid-area: main;
+    background: yellowgreen;
+}
+.footer{
+    grid-area: footer;
+    background: red;
+}

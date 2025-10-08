@@ -1,0 +1,11 @@
+div{
+    display: flex;
+    align-items: flex-start;
+    background: rgba(0, 0, 255, 0.458);
+    border: 1px solid;
+    border-radius: 10px;
+}
+
+p{
+    color: white;
+}
